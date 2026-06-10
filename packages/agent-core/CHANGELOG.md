@@ -1,5 +1,14 @@
 # @moonshot-ai/agent-core
 
+## 0.12.2
+
+### Patch Changes
+
+- [#604](https://github.com/MoonshotAI/kimi-code/pull/604) [`7ec738c`](https://github.com/MoonshotAI/kimi-code/commit/7ec738c4a1de41b3a042cfb48700dfaf51e9de94) - Fix premature stream close errors when shell processes time out or are killed.
+
+- Updated dependencies [[`d8cdebf`](https://github.com/MoonshotAI/kimi-code/commit/d8cdebf3c03efa3a3dfa4f1deb3186a8f8f7f5ef)]:
+  - @moonshot-ai/kosong@0.4.4
+
 ## 0.12.1
 
 ### Patch Changes

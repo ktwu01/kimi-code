@@ -1,5 +1,14 @@
 # @moonshot-ai/acp-adapter
 
+## 0.2.5
+
+### Patch Changes
+
+- [#628](https://github.com/MoonshotAI/kimi-code/pull/628) [`0ee9106`](https://github.com/MoonshotAI/kimi-code/commit/0ee91066eaa8ec794c8337faefc14d1b1200ce82) - Fix ACP file reads and edits for Windows workspaces opened through IDE clients.
+
+- Updated dependencies [[`7ec738c`](https://github.com/MoonshotAI/kimi-code/commit/7ec738c4a1de41b3a042cfb48700dfaf51e9de94)]:
+  - @moonshot-ai/agent-core@0.12.2
+
 ## 0.2.4
 
 ### Patch Changes
